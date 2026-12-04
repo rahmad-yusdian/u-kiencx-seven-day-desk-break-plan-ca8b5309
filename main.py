@@ -49,7 +49,6 @@ def main() -> int:
 
     output_dir = os.environ.get("ENTRY_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, mode=0o755, exist_ok=True)
-    os.chmod(output_dir, 0o755)
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(ENTRY_TEXT)
